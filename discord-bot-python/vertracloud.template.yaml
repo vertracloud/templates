@@ -1,6 +1,6 @@
 # Starter project, open and editable: discord.py 2.7.1 (MIT), /ping command.
 id: discord-bot-python
-version: 1.0.0
+version: 1.0.1
 name: { pt-br: Bot de Discord (Python), en: Discord bot (Python), es: Bot de Discord (Python) }
 description:
   pt-br: Bot de Discord com discord.py e o comando /ping. Ponto de partida para o seu bot.
@@ -33,7 +33,7 @@ services:
     runtime_version: recommended
     main: main.py
     start: python3 -u main.py
-    ram: { min: 100, recommended: 256 }
+    ram: { min: 256, recommended: 256 }
     web: none   # outbound connections only
     env:
       DISCORD_TOKEN: "{{inputs.discord_token}}"
