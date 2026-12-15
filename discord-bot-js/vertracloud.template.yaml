@@ -1,6 +1,6 @@
 # Starter project, open and editable: discord.js 14.27.0 (Apache-2.0), /ping command.
 id: discord-bot-js
-version: 1.0.0
+version: 1.0.1
 name: { pt-br: Bot de Discord (JavaScript), en: Discord bot (JavaScript), es: Bot de Discord (JavaScript) }
 description:
   pt-br: Bot de Discord com discord.js e o comando /ping. Ponto de partida para o seu bot.
@@ -33,7 +33,7 @@ services:
     runtime_version: recommended
     main: index.js
     start: node index.js
-    ram: { min: 100, recommended: 256 }
+    ram: { min: 256, recommended: 256 }
     web: none   # outbound connections only
     env:
       DISCORD_TOKEN: "{{inputs.discord_token}}"
